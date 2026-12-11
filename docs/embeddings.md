@@ -4,7 +4,7 @@ Embeddings are numerical vector representations that enable AI systems to captur
 
 Modern multilingual AI systems rely heavily on embeddings for semantic search, Retrieval-Augmented Generation (RAG), recommendation systems, clustering, retrieval, reranking, and cross-lingual transfer.
 
-Within the Multilingual Benchmark Explorer, embeddings provide the foundation for investigating how meaning is represented across languages, language families, writing systems, and resource settings.
+Within the Multilingual Evaluation Lab, embeddings provide the foundation for investigating how meaning is represented across languages, language families, writing systems, and resource settings.
 
 ---
 

@@ -4,7 +4,7 @@ Tokenization is one of the foundational components of modern AI systems.
 
 Before a language model can represent meaning through embeddings or perform reasoning, text must first be converted into tokens. The quality of tokenization directly influences model efficiency, vocabulary coverage, retrieval performance, translation quality, and downstream AI tasks.
 
-Within the Multilingual Benchmark Explorer, tokenization is studied across language families, writing systems, morphological types, and resource settings to better understand how modern multilingual AI systems process human language.
+Within the Multilingual Evaluation Lab, tokenization is studied across language families, writing systems, morphological types, and resource settings to better understand how modern multilingual AI systems process human language.
 
 ---
 

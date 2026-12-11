@@ -1,12 +1,10 @@
 # Language Families
 
-This document serves as the authoritative research inventory for languages included in the Multilingual Benchmark Explorer.
+This document serves as the authoritative research inventory for languages included in the Multilingual Evaluation Lab.
 
 This inventory is broader than the project's active implementation scope. It identifies languages that may support future comparative work involving tokenization, embeddings, retrieval, evaluation, language contact, morphology, writing systems, and cross-lingual transfer.
 
-Only a small, explicitly identified set of languages will be active in implemented benchmarks at any given time. The current implementation begins with English and Finnish.
-
-Inclusion in this inventory does not mean that every language is under active study or will receive equal coverage. Languages will move into active experiments only when they support a defined AI engineering or evaluation question.
+Finnish is the current study language. The [language profiles](languages/) cover Finnish and possible comparison languages, and the [current research plan](../README.md#current-focus) identifies the active studies. A language enters an active experiment when it supports a defined evaluation question and suitable data are available.
 
 ---
 
@@ -186,7 +184,7 @@ See:
 
 # Repository connections
 
-This document serves as the authoritative research inventory for the repository. Active benchmark languages are identified separately in the main README and applicable evaluation decisions.
+This document serves as the authoritative research inventory for the repository. The [current research plan](../README.md#current-focus) identifies the study languages.
 
 Related documentation includes:
 

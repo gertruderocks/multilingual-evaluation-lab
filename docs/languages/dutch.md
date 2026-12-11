@@ -210,4 +210,4 @@ Future bibliography
 ### Related projects
 
 - Dutch Study Agent
-- Multilingual Benchmark Explorer
+- Multilingual Evaluation Lab

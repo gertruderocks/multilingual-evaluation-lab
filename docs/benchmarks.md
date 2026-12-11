@@ -2,7 +2,7 @@
 
 Benchmarks are essential tools for understanding, comparing, and improving multilingual AI systems.
 
-Within the Multilingual Benchmark Explorer, benchmarks are used not simply to rank models, but to investigate how multilingual AI systems behave across language families, language contact settings, writing systems, morphology, resource availability, and underrepresented language communities.
+Within the Multilingual Evaluation Lab, benchmarks are used not simply to rank models, but to investigate how multilingual AI systems behave across language families, language contact settings, writing systems, morphology, resource availability, and underrepresented language communities.
 
 The objective is to explain *why* multilingual systems succeed or fail rather than simply report benchmark scores.
 
@@ -55,7 +55,7 @@ Most importantly, each benchmark should isolate one or more variables that influ
 
 # Benchmark dimensions
 
-The Multilingual Benchmark Explorer investigates multilingual AI across several complementary dimensions.
+The Multilingual Evaluation Lab investigates multilingual AI across several complementary dimensions.
 
 ## Language family relationships
 

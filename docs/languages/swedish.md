@@ -6,7 +6,7 @@ Swedish is a North Germanic language that serves as an important reference point
 
 Although Swedish has relatively moderate morphology compared with languages such as Finnish or Turkish, it provides valuable opportunities to investigate language contact, multilingual retrieval, translation, and cross-lingual transfer across both Germanic and Uralic languages.
 
-Within the Multilingual Benchmark Explorer, Swedish serves as an important comparison language for studies involving Finnish, Meänkieli, North Sámi, Norwegian, Danish, Dutch, and German.
+Swedish is a possible comparison language for studies involving Finnish, Meänkieli, North Sámi, Norwegian, Danish, Dutch, and German.
 
 ---
 
@@ -214,7 +214,7 @@ Potential investigations include:
 
 ---
 
-## Why this language belongs in the Multilingual Benchmark Explorer
+## Why this language belongs in the Multilingual Evaluation Lab
 
 Swedish provides an important bridge between Germanic languages and the multilingual environment of Northern Europe.
 
