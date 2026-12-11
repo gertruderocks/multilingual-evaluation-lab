@@ -1,6 +1,6 @@
 # Comparative Methodology
 
-The Multilingual Benchmark Explorer investigates multilingual AI through carefully designed comparative experiments.
+The Multilingual Evaluation Lab investigates multilingual AI through carefully designed comparative experiments.
 
 Rather than comparing languages at random, each comparison is selected to isolate one or more variables that influence multilingual AI systems.
 

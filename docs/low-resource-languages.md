@@ -6,7 +6,7 @@ Unlike higher-resource languages, many languages have limited digital resources 
 
 These limitations influence every stage of the AI pipeline, including tokenization, embeddings, retrieval, translation, evaluation, and downstream applications.
 
-Within the Multilingual Benchmark Explorer, resource availability is studied alongside language family relationships, language contact, writing systems, morphology, Indigenous languages, and national minority languages to better understand multilingual AI.
+Within the Multilingual Evaluation Lab, resource availability is studied alongside language family relationships, language contact, writing systems, morphology, Indigenous languages, and national minority languages to better understand multilingual AI.
 
 ---
 
@@ -115,7 +115,7 @@ Potential evaluation areas include:
 
 ---
 
-# Languages currently explored
+# Languages in the research inventory
 
 Examples include:
 

@@ -2,7 +2,7 @@
 
 Multilingual Large Language Models (LLMs) are trained to understand and generate text across multiple languages.
 
-Within the Multilingual Benchmark Explorer, multilingual LLMs are studied from an AI engineering perspective with an emphasis on evaluation, retrieval, tokenization, multilingual reasoning, and cross-lingual transfer.
+Within the Multilingual Evaluation Lab, multilingual LLMs are studied from an AI engineering perspective with an emphasis on evaluation, retrieval, tokenization, multilingual reasoning, and cross-lingual transfer.
 
 Rather than focusing on individual models, this repository investigates the engineering questions that arise when deploying multilingual AI systems across diverse languages and language communities.
 

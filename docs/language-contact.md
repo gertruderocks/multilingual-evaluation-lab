@@ -8,7 +8,7 @@ For multilingual AI engineering, both perspectives are important.
 
 Languages from different language families may nevertheless share vocabulary, writing systems, semantic concepts, discourse patterns, or parallel resources because of centuries of contact. Likewise, languages within the same language family may diverge through different historical, political, and cultural experiences.
 
-The Multilingual Benchmark Explorer treats language contact as an important dimension of multilingual AI alongside language families, morphology, writing systems, and resource availability.
+The Multilingual Evaluation Lab treats language contact as an important dimension of multilingual AI alongside language families, morphology, writing systems, and resource availability.
 
 ---
 

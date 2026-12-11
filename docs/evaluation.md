@@ -4,7 +4,7 @@ Evaluation is a fundamental component of multilingual AI engineering.
 
 Modern AI systems should be evaluated not only for overall benchmark performance, but also for how consistently they perform across languages that differ in linguistic structure, resource availability, writing systems, and historical relationships.
 
-Within the Multilingual Benchmark Explorer, evaluation extends beyond leaderboard scores to investigate *why* multilingual systems succeed or fail.
+Within the Multilingual Evaluation Lab, evaluation extends beyond leaderboard scores to investigate *why* multilingual systems succeed or fail.
 
 ---
 
@@ -39,7 +39,7 @@ The goal is to understand model behavior rather than simply report benchmark sco
 
 # Dimensions of evaluation
 
-The Multilingual Benchmark Explorer evaluates multilingual AI across several complementary dimensions.
+The Multilingual Evaluation Lab evaluates multilingual AI across several complementary dimensions.
 
 ## Language family relationships
 

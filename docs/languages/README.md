@@ -1,12 +1,26 @@
 # Languages
 
-This directory contains AI engineering profiles for the languages explored throughout the Multilingual Benchmark Explorer.
+This directory contains AI engineering profiles for the languages explored throughout the Multilingual Evaluation Lab.
 
 Rather than serving as general linguistic references, these documents focus on the language characteristics that influence multilingual AI systems, including tokenization, morphology, embeddings, retrieval, evaluation, translation, and cross-lingual transfer.
 
 Together, these profiles support comparative analysis across language families, language contact zones, writing systems, morphological types, and resource availability.
 
-The authoritative inventory of languages included in this repository is maintained in `language-families.md`. Individual language profiles should complement that document rather than duplicate it.
+Finnish is the current study language. The other profiles describe possible comparisons for future studies. The [current research plan](../../README.md#current-focus) lists the active work.
+
+## Language profiles
+
+| Language | Research role |
+| --- | --- |
+| [Finnish](finnish.md) | Primary study language for Finnish V1 and Finnish Wikipedia self-retrieval |
+| [Estonian](estonian.md) | Possible follow-up and a comparison for Finnic morphology and retrieval |
+| [North Sámi](north-sami.md) | Possible comparison for Indigenous language technology and resource availability |
+| [Swedish](swedish.md) | Possible Nordic comparison for multilingual evaluation and language contact |
+| [Norwegian](norwegian.md) | Possible comparison for written varieties and Nordic multilingual NLP |
+| [Dutch](dutch.md) | Possible West Germanic comparison for compounds and multilingual NLP |
+| [Russian](russian.md) | Possible Slavic comparison for morphology, writing systems, and language contact |
+
+The [language families inventory](../language-families.md) covers the broader research scope. Each profile focuses on that language's role in possible studies.
 
 ---
 
@@ -86,10 +100,10 @@ General concepts such as tokenization, embeddings, retrieval, evaluation, langua
 
 In particular:
 
-- `language-families.md` defines the repository's language inventory.
-- `language-contact.md` explores historical and sociolinguistic relationships between languages.
-- `comparative-methodology.md` explains how multilingual experiments are designed.
-- Topic documents such as `tokenization.md`, `embeddings.md`, `retrieval.md`, and `evaluation.md` explain general AI concepts.
+- [Language families](../language-families.md) defines the repository's language inventory.
+- [Language contact](../language-contact.md) explores historical and sociolinguistic relationships between languages.
+- [Comparative methodology](../comparative-methodology.md) explains how multilingual experiments are designed.
+- [Tokenization](../tokenization.md), [embeddings](../embeddings.md), [retrieval](../retrieval.md), and [evaluation](../evaluation.md) explain general AI concepts.
 
 Language profiles should build upon these documents by focusing on what is unique or noteworthy about each language from an AI engineering perspective.
 

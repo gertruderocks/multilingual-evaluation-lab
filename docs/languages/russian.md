@@ -6,7 +6,7 @@ Russian is one of the world's most important languages for multilingual AI engin
 
 As an East Slavic language with rich fusional morphology, the Cyrillic writing system, and extensive multilingual resources, Russian provides an outstanding benchmark for studying tokenization, embeddings, retrieval, multilingual reasoning, and cross-lingual transfer.
 
-Within the Multilingual Benchmark Explorer, Russian serves as the flagship Slavic language and as an important bridge between Slavic, Uralic, Turkic, and Caucasian language communities.
+Russian offers a possible Slavic comparison and a way to study connections among Slavic, Uralic, Turkic, and Caucasian language communities.
 
 ---
 
@@ -235,9 +235,9 @@ Potential investigations include:
 
 ---
 
-## Why this language belongs in the Multilingual Benchmark Explorer
+## Why this language belongs in the Multilingual Evaluation Lab
 
-Russian serves as the repository's flagship Slavic language and its primary benchmark for investigating fusional morphology, Cyrillic tokenization, and multilingual AI across Northern Eurasia.
+Russian offers a comparison for investigating fusional morphology, Cyrillic tokenization, and multilingual AI across Northern Eurasia.
 
 Its combination of rich linguistic resources, extensive multilingual datasets, and long history of interaction with Uralic, Turkic, Baltic, and Caucasian language communities makes it uniquely valuable for studying how language family relationships, writing systems, and language contact influence modern multilingual AI systems.
 

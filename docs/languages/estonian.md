@@ -6,7 +6,7 @@ Estonian is a Finnic language within the Uralic language family and one of the c
 
 Estonian combines rich morphology with strong digital infrastructure, established language-technology resources, and a history of sustained contact with German, Russian, Swedish, Finnish, and neighboring Baltic languages.
 
-Within the Multilingual Benchmark Explorer, Estonian serves as a primary benchmark for studying tokenization, embeddings, retrieval, multilingual evaluation, and cross-lingual transfer between closely related languages.
+Estonian is a candidate for a follow-up study and for comparisons with Finnish in tokenization, morphology, retrieval, and cross-lingual transfer.
 
 ---
 
@@ -292,9 +292,9 @@ Potential investigations include:
 
 ---
 
-## Why this language belongs in the Multilingual Benchmark Explorer
+## Why this language belongs in the Multilingual Evaluation Lab
 
-Estonian serves as the repository’s primary comparison language for Finnish and as an important case study in multilingual AI across the Baltic and Nordic regions.
+Estonian offers a close comparison with Finnish and a way to study multilingual AI across the Baltic and Nordic regions.
 
 Its combination of rich Finnic morphology, strong digital language resources, close relationship with Finnish, and sustained contact with German, Russian, Swedish, and Latvian makes it especially valuable for separating the effects of language-family relationships, language contact, writing systems, and resource availability.
 

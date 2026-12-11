@@ -4,7 +4,7 @@ Morphology studies how words are formed and how their internal structure conveys
 
 For multilingual AI systems, morphology is far more than a linguistic concept—it directly influences tokenization, embeddings, retrieval, translation, language modeling, and overall system performance.
 
-Within the Multilingual Benchmark Explorer, morphology is studied as one of the key variables that helps explain why multilingual AI systems behave differently across languages.
+Within the Multilingual Evaluation Lab, morphology is studied as one of the key variables that helps explain why multilingual AI systems behave differently across languages.
 
 ---
 

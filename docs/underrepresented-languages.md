@@ -4,7 +4,7 @@ Modern multilingual AI should support the full diversity of the world's language
 
 Many languages remain underrepresented in AI and NLP because of historical, political, educational, economic, or technological factors rather than linguistic importance.
 
-Within the Multilingual Benchmark Explorer, underrepresented languages provide valuable opportunities to study multilingual AI engineering, tokenization, embeddings, retrieval, evaluation, translation, and cross-lingual transfer while helping build more inclusive language technologies.
+Within the Multilingual Evaluation Lab, underrepresented languages provide valuable opportunities to study multilingual AI engineering, tokenization, embeddings, retrieval, evaluation, translation, and cross-lingual transfer while helping build more inclusive language technologies.
 
 ---
 

@@ -1,207 +1,56 @@
 # Multilingual Evaluation Lab
 
-A practical evaluation project for studying how multilingual AI systems retrieve, represent, and transfer meaning across languages.
-
-The v1 case study focuses on Finnish retrieval evaluation, with a small comparison set of additional languages used only where they support a defined evaluation question.
-
-## Why this project?
-
-Multilingual AI systems operate across languages that differ in morphology, writing systems, available training data, historical relationships, and cultural context.
-
-This project develops small, reproducible evaluations for investigating those differences while practicing evaluation design, retrieval, error analysis, structured reporting, and multilingual NLP.
-
-A working evaluation principle is:
-
-**Scope → evidence → allowed claim**
-
-Each evaluation should make clear:
-
-- what is being tested
-- what evidence was collected
-- how results were judged
-- what limitations apply
-- what conclusions the evidence can reasonably support
-
-## v1 scope
-
-The first implementation focuses on a bounded Finnish retrieval evaluation.
-
-The v1 language set is:
-
-- Finnish
-- Estonian
-- North Sámi
-- Swedish
-- Norwegian
-- Dutch
-- Russian
-
-Finnish is the primary case-study language. The other languages are comparison languages, not a commitment to build a complete benchmark suite for each one.
-
-A language is included in an active evaluation only when it serves a defined evaluation question and appropriate data can be created or sourced responsibly.
-
-## v1 goals
-
-- define a reproducible multilingual retrieval evaluation
-- separate evaluation definitions from evaluation results
-- combine automated metrics with human-reviewed judgments
-- record error cases and limitations
-- produce machine-readable evaluation artifacts
-- make claims that remain within the documented evaluation scope
+Research notes and evaluation designs for multilingual NLP. The lab studies how AI systems represent language, retrieve information, and produce outputs that can be evaluated against explicit criteria.
 
 ## Current focus
 
-The current implementation is intentionally narrow.
+Career Lab develops two complementary tracks. **Finnish V1** is the flagship human-reviewed study. **Mini Experiment #1** is the first in a series of small, mechanically scored NLP experiments. This repository documents the research plans and evaluation methods. Study results will be linked after a documented run.
 
-Primary areas of work include:
+### Finnish V1
 
-- multilingual retrieval evaluation
-- Finnish as the primary case study
-- human-reviewed and automated judgments
-- error analysis
-- machine-readable evaluation definitions and results
-- reproducible evaluation design
-- explicit limitations and claim boundaries
+Finnish V1 is a planned human evaluation of model-produced Finnish forms in sentence context, with a narrow focus on vowel harmony and suffix realization. The design targets about 40 scored items and three native Finnish reviewers.
+
+The review plan calls for calibration, independent judgments, and adjudication by disagreement type. Preserve the original ratings and record adjudication separately. Report reviewer coverage, agreement, uncertainty, and item defects alongside the observed error patterns. The evidence supports conclusions about the tested items and outputs under the documented conditions.
+
+Before collecting judgments, version the item set, model outputs, rubric, reviewer assignments, and analysis plan. Allow time for calibration and review on the flagship's own schedule.
+
+### Mini Experiment #1: Finnish Wikipedia self-retrieval
+
+**Research question.** How does Finnish inflection affect the rank of the correct Wikipedia article when exact word overlap drops?
+
+Use a Finnish Wikipedia title as the query and its corresponding article as the known relevant document. The baseline uses title words that recur verbatim in the article body. The other conditions use a valid Finnish inflection of the same lemma and a non-morphological character edit matched for edit distance. The matched edit helps assess how much of a ranking change can be explained by sensitivity to surface form. Relevance comes from the title–article pairing, so the experiment can be scored without recruiting reviewers.
+
+The design proposes raw-token BM25, lemmatized BM25, and a multilingual embedding retriever. Before the scored run, record the article snapshot, sampling and indexing rules, analyzer and retriever versions, control-matching rules, exclusions, and rank metrics such as Recall@10 and mean reciprocal rank. Report paired rank changes, usable sample sizes, and representative errors. Check for effects from title leakage, lexical overlap, and tokenization when interpreting the results.
+
+The mini-experiments are planned as a separate project with shared evaluation code and a versioned specification for each study. The portfolio case study will link to the run artifacts, code, and data where available.
+
+### Earlier designs
+
+The July [evaluation strategy decision](docs/adr/003-evaluation-strategy.md) proposed an English–Finnish groundedness benchmark for a strict retrieval-augmented generation (RAG) workflow. It records the lab's approach to separating human and automated judgments and tracing answer claims to evidence.
+
+The August [Finnish retrieval plan](https://github.com/gertruderocks/multilingual-evaluation-lab/blob/27e54186ec8f80d37d167ea9fb0bbd0eff6b2ba6/README.md) explored a human-reviewed relevance evaluation. Related bridge-study notes considered how to assess whether ratings remain comparable after a rubric change. The evaluation lifecycle carries forward the shared methods for versioning evidence and limiting claims.
 
 ## Evaluation approach
 
-Evaluations should be designed around a specific engineering or research question rather than around broad language coverage.
+**Scope → evidence → allowed claim**
 
-A typical evaluation should document:
+Start with a specific question. Document the task, language, dataset, configuration, scoring rules, and the evidence each evaluator can provide. Keep evaluation definitions, independent judgments, and measured results separately versioned. Report denominators, exclusions, error cases, limitations, and the conclusion the evidence supports.
 
-1. the evaluation question
-2. the scope and language coverage
-3. the dataset or examples used
-4. the retrieval or model configuration
-5. the metrics and evaluator types
-6. human-review criteria where applicable
-7. observed failure cases
-8. limitations
-9. conclusions supported by the available evidence
-
-Evaluation definitions and evaluation results should remain separate so that experiments can be rerun, compared, and reviewed without changing the original evaluation specification.
+An evaluation record should capture the input data and configuration, references or relevance judgments, evaluator outputs, and results. Use machine-readable records where they make a study easier to rerun or review. See the [evaluation lifecycle](docs/evaluation-lifecycle.md) and [comparative methodology](docs/comparative-methodology.md).
 
 ## Language coverage
 
-Finnish is the primary v1 case-study language.
-
-The comparison set includes:
-
-- Estonian
-- North Sámi
-- Swedish
-- Norwegian
-- Dutch
-- Russian
-
-These languages provide useful contrasts in morphology, language family, resource availability, regional context, and multilingual model behavior.
-
-They are not all active benchmark targets in v1.
-
-Language-specific notes are maintained in [`docs/languages/`](docs/languages/).
-
-## Comparative methodology
-
-Comparisons are designed around specific multilingual AI questions rather than around language pairs chosen only because they are historically or geographically related.
-
-Useful comparison dimensions may include:
-
-- related languages with different resource levels
-- languages with different morphological characteristics
-- majority-language and minority-language settings
-- differences in retrieval behavior
-- differences in error patterns
-- differences in evaluator confidence or coverage
-
-The goal is not to rank languages. The goal is to understand when and why an evaluation workflow behaves differently across language settings.
-
-See [`docs/comparative-methodology.md`](docs/comparative-methodology.md) for the developing comparative framework.
-
-## Evaluation artifacts
-
-The project will use structured artifacts so that evaluation decisions and results can be inspected independently.
-
-Planned artifact types include:
-
-- evaluation definitions
-- query or test-case records
-- expected-answer or relevance judgments
-- evaluator outputs
-- human-review records
-- error classifications
-- result summaries
-- limitation records
-- evaluation-scope and claim records
-
-JSON will be used where machine-readable records are useful.
+Finnish is the current study language. The [language notes](docs/languages/) cover Finnish, Estonian, North Sámi, Swedish, Norwegian, Dutch, and Russian. Future comparisons depend on a defined evaluation question and suitable data.
 
 ## Documentation
 
-Core documentation will focus on the evaluation system rather than on maintaining a broad catalog of multilingual AI topics.
+- [Evaluation](docs/evaluation.md) covers metrics, human judgments, and evaluation design.
+- [Retrieval](docs/retrieval.md) covers lexical and dense search and ranking metrics.
+- [Morphology](docs/morphology.md) and [tokenization](docs/tokenization.md) describe linguistic and representation choices that can affect retrieval.
+- [Language families](docs/language-families.md) and [language contact](docs/language-contact.md) provide a broader research inventory.
 
-Current and planned documentation includes:
+Planned documentation includes evaluator types, evaluation artifact schemas, and study reports with their supporting evidence.
 
-- [`docs/evaluation.md`](docs/evaluation.md) — evaluation concepts and strategy
-- [`docs/comparative-methodology.md`](docs/comparative-methodology.md) — comparative evaluation principles
-- [`docs/retrieval.md`](docs/retrieval.md) — retrieval concepts relevant to the case study
-- [`docs/languages/`](docs/languages/) — language-specific notes for the v1 comparison set
+## Future investigations
 
-Planned v1 documentation includes:
-
-- `docs/architecture.md`
-- `docs/evaluation-lifecycle.md`
-- `docs/evaluator-types.md`
-- a Finnish retrieval case-study document
-- machine-readable evaluation definitions and results
-
-Some existing exploratory documents may be revised, archived, or removed as the repository is narrowed around the v1 evaluation workflow.
-
-## Future investigation areas
-
-Possible extensions after v1 include:
-
-- cross-lingual retrieval
-- multilingual embeddings
-- tokenization and morphology
-- retrieval-augmented generation
-- evaluation in lower-resource language settings
-- prompt regression testing
-
-These are future directions, not v1 commitments.
-
-## Reproducibility
-
-The project aims to make evaluation work understandable and repeatable.
-
-Where possible, each experiment should record:
-
-- input data
-- configuration
-- model or retrieval settings
-- evaluator version
-- scoring criteria
-- human-review criteria
-- result artifacts
-- known limitations
-
-Changes to evaluation definitions should be versioned rather than silently replacing earlier specifications.
-
-## Limitations
-
-This project is intentionally small.
-
-Results from a limited language set, dataset, model, or evaluator should not be generalized to multilingual AI systems as a whole.
-
-A successful result in one language does not establish equivalent performance in another language.
-
-Automated metrics should not be treated as substitutes for human review when meaning, relevance, or linguistic quality requires interpretation.
-
-The project therefore treats limitations as part of the evaluation result rather than as an afterthought.
-
-## Long-term vision
-
-Multilingual Evaluation Lab will develop incrementally through small, reproducible experiments.
-
-The long-term goal is to build practical experience with multilingual AI evaluation while documenting how scope, evidence, evaluator design, and language characteristics affect the conclusions that can responsibly be drawn from an experiment.
-
-The project emphasizes transparent evidence, reproducibility, explicit limitations, and careful interpretation of uneven performance across languages.
+Possible mini-experiments include Finnish analyzer coverage and disagreement, tokenizer behavior across Finnish inflections, and an Estonian follow-up. Cross-lingual retrieval, multilingual embeddings, grounded answer evaluation, prompt regression testing, and evaluation in lower-resource language settings are longer-term research directions.

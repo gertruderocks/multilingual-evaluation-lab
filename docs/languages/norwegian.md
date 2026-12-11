@@ -6,7 +6,7 @@ Norwegian is a North Germanic language that provides an excellent benchmark for 
 
 Its close relationship with Swedish and Danish, strong digital language resources, and important role in multilingual public services make Norwegian especially valuable for investigating tokenization, embeddings, retrieval, multilingual evaluation, and language contact.
 
-Within the Multilingual Benchmark Explorer, Norwegian serves as the flagship language for studying multilingual AI in the Nordic region and as a primary comparison language for North Sámi.
+Norwegian offers a possible comparison for studying multilingual AI in the Nordic region and for work involving North Sámi.
 
 ---
 
@@ -247,9 +247,9 @@ Potential investigations include:
 
 ---
 
-## Why this language belongs in the Multilingual Benchmark Explorer
+## Why this language belongs in the Multilingual Evaluation Lab
 
-Norwegian serves as the repository's flagship language for investigating multilingual AI in the Nordic region.
+Norwegian offers a way to study the role of multiple written standards in Nordic multilingual AI.
 
 Its close relationships with Swedish and Danish, important role in multilingual public services, and connection to Indigenous language technology through North Sámi make Norwegian an outstanding case study for understanding how multilingual AI systems support real-world multilingual societies.
 

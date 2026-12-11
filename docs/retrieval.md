@@ -4,7 +4,7 @@ Retrieval is one of the core capabilities of modern AI systems.
 
 Rather than generating answers solely from model parameters, retrieval systems identify relevant information from external knowledge sources and incorporate it into downstream tasks such as search, question answering, Retrieval-Augmented Generation (RAG), recommendation systems, and AI agents.
 
-Within the Multilingual Benchmark Explorer, retrieval is studied across multiple languages, writing systems, language families, and resource settings to better understand how multilingual AI systems access and rank information.
+Within the Multilingual Evaluation Lab, retrieval is studied across multiple languages, writing systems, language families, and resource settings to better understand how multilingual AI systems access and rank information.
 
 ---
 

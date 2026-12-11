@@ -6,7 +6,7 @@ North Sámi is an Indigenous Uralic language spoken across northern Norway, Swed
 
 Although it has comparatively limited digital resources, North Sámi represents one of the most important case studies for multilingual AI because it combines rich morphology, multilingual public-service requirements, cross-border language technology, and Indigenous language support.
 
-Within the Multilingual Benchmark Explorer, North Sámi serves as the flagship language for investigating Indigenous language technology and multilingual AI systems that support smaller language communities.
+North Sámi offers a possible comparison for studying Indigenous language technology and multilingual AI systems that support smaller language communities.
 
 ---
 
@@ -249,9 +249,9 @@ Potential investigations include:
 
 ---
 
-## Why this language belongs in the Multilingual Benchmark Explorer
+## Why this language belongs in the Multilingual Evaluation Lab
 
-North Sámi serves as the repository's flagship Indigenous language.
+North Sámi brings an Indigenous language perspective to the lab's research inventory.
 
 It represents one of the most important opportunities to investigate how multilingual AI systems can support real-world language communities through multilingual retrieval, educational AI, public-service technology, translation, and cross-border communication.
 

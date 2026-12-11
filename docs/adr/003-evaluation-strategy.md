@@ -2,17 +2,17 @@
 
 ## Status
 
-Accepted
+Accepted as the lab's evaluation strategy. The [current research plan](../../README.md#current-focus) records the study sequence.
 
 ## Context
 
-The Multilingual Benchmark Explorer needs a consistent way to evaluate multilingual AI systems across languages, components, and end-to-end workflows.
+The Multilingual Evaluation Lab needs a consistent way to evaluate multilingual AI systems across languages, components, and end-to-end workflows.
 
 A single aggregate score can hide serious failures in individual languages, language groups, or evaluation categories. The project therefore needs an evaluation strategy that makes uneven performance visible and separates human judgment from automated evaluation.
 
 ## Decision
 
-The project will evaluate the whole system, not only the underlying model.
+The evaluation strategy covers individual components and end-to-end workflows. Each study specifies which part of the system its evidence covers.
 
 Evaluation will be organized around three dimensions:
 
@@ -31,9 +31,11 @@ Human labels and automated evaluator results will be stored separately so that e
 
 Results will be reported by language and evaluation category. The project will also track worst-language performance, severe failures, and other subgroup results rather than relying only on overall averages.
 
-The first implemented benchmark will be a small strict-RAG groundedness benchmark in English and Finnish.
+## Earlier benchmark proposal
 
-Initial groundedness evaluation will track:
+The July 2026 plan proposed a small English–Finnish groundedness benchmark for a strict retrieval-augmented generation (RAG) workflow. This is a candidate for future work. The current plan describes Finnish V1 and Finnish Wikipedia self-retrieval.
+
+The groundedness benchmark would track these measures.
 
 - Supported claims
 - Unsupported claims
@@ -48,4 +50,4 @@ This strategy creates a reusable foundation for future multilingual benchmarks.
 
 It also requires more detailed test data, language-specific reporting, and careful distinction between reference labels and automated judgments.
 
-The initial benchmark will remain deliberately small so that the data model and evaluation workflow can be tested before the project expands to more languages and metrics.
+Start with a bounded study so that the data model and evaluation workflow can be tested before expanding to more languages or metrics.
