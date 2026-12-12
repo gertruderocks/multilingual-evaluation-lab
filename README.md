@@ -1,8 +1,10 @@
 # Multilingual Evaluation Lab
 
-I design evaluations for multilingual search and language models, starting with Finnish. A search for *ruuassa* (“in the food”) can miss an article that uses *ruoka* (“food”). A language model has a related task when it needs to choose the form of a word that fits a sentence.
+I run small, reproducible experiments on multilingual search and language models. I’m focusing on studies I can carry out independently, with more work in Finnish followed by Estonian and other languages.
 
-[Published mini-experiments](#published-mini-experiments) · [Finnish V1 study plan](#finnish-v1) · [Evaluation methods](#evaluation-approach)
+The first studies started with a Finnish search problem. A search for *ruuassa* (“in the food”) can miss an article that uses *ruoka* (“food”).
+
+[Published mini-experiments](#published-mini-experiments) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
 
 ## Current focus
 
@@ -18,11 +20,9 @@ The three studies start with Finnish Wikipedia searches that miss the intended a
 
 I publish the test inputs, scoring code, saved results, and replay instructions so readers can rerun the comparisons and trace individual failures. [Mini-experiments repository](https://github.com/gertruderocks/multilingual-nlp-mini-experiments)
 
-### Finnish V1
+### Future investigations
 
-**Planned human evaluation.** Can a language model produce the right form of a Finnish word in context? The study focuses on suffixes and vowel harmony, which affects the vowels in some Finnish endings. The design calls for about 40 scored items and three native Finnish reviewers.
-
-Before collecting ratings, I’ll version the test items, model outputs, rubric, and analysis plan. Reviewers would practice using the rubric, judge outputs independently, and resolve disagreements by type. I plan to preserve the original ratings and record resolved decisions separately. The report will describe which items reviewers covered, how often they agreed, and where uncertainty or flaws in the test items affect the findings.
+Possible Finnish follow-ups include testing whether better handling of compounds improves search, examining how tokenizers split words, and comparing keyword and embedding-based search. For Estonian, I’ll build the test cases from Estonian sources. Later experiments may explore cross-lingual retrieval, how well sources support AI answers, prompt regression testing, and evaluation for languages with fewer digital resources. [Series roadmap](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#next-studies)
 
 ## Evaluation approach
 
@@ -46,6 +46,17 @@ Finnish is the current study language. The [language notes](docs/languages/) cov
 - [Retrieval](docs/retrieval.md), [morphology](docs/morphology.md), and [tokenization](docs/tokenization.md) cover how search systems match words and rank results.
 - [Language families](docs/language-families.md) and [language contact](docs/language-contact.md) cover possible comparisons across languages.
 
-## Future investigations
+## Longer-term study
 
-Possible follow-ups include testing how tokenizers split Finnish words, comparing keyword and embedding-based search, and adapting the evaluation to Estonian. Longer-term questions include cross-lingual retrieval, whether sources support AI answers, prompt regression testing, and evaluation for languages with fewer digital resources. [Series roadmap](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#next-studies)
+### Finnish V1
+
+I’d like to return to this study plan for evaluating Finnish word forms in context with native-speaker review.
+
+<details>
+<summary>Finnish V1 study design</summary>
+
+**Planned human evaluation.** Can a language model produce the right form of a Finnish word in context? The study focuses on suffixes and vowel harmony, which affects the vowels in some Finnish endings. The design calls for about 40 scored items and three native Finnish reviewers.
+
+Before collecting ratings, I’ll version the test items, model outputs, rubric, and analysis plan. Reviewers would practice using the rubric, judge outputs independently, and resolve disagreements by type. I plan to preserve the original ratings and record resolved decisions separately. The report will describe which items reviewers covered, how often they agreed, and where uncertainty or flaws in the test items affect the findings.
+
+</details>
