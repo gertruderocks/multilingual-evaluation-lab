@@ -8,11 +8,26 @@ I design reproducible evaluations for multilingual search and AI. This repositor
 
 ### Published mini-experiments
 
-- **Finnish.** Four studies cover dictionary-form matching, query expansion, analyzer output, and similarity search. In #3, I traced missing compound forms to the filter that processed an analyzer’s output. [Finnish studies #1–#4](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-studies) · [Analyzer audit](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/03-finnish-analyzers/README.md)
-- **Estonian.** Three studies test dictionary-form search, query expansion, and short and long forms of the same word. In #6, I tracked which targets expansion recovered and which added results were off-topic. Both measures matter when deciding whether to expand an ambiguous query. [Estonian studies #5–#7](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Query expansion study](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/06-etwiki-query-expansion/README.md)
-- **Finnish and Estonian.** In #8, two tokenizers returned the same number of pieces for two Estonian words but split them at different positions. The write-up shows what to record alongside token counts when reviewing a tokenizer change. [Tokenizer comparison #8](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/08-fi-et-tokenization/README.md)
+Each write-up includes a worked example, test inputs, code, saved results, and instructions to rerun the check.
 
-Each write-up includes a worked example, test inputs, code, saved results, and replay instructions. [All eight studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments)
+#### Finnish studies
+
+- Dictionary-form search put the intended article in the top ten for 12 of 20 inflected queries. Exact-word search missed all 20. [#1 · Exact-word and dictionary-form search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/01-fiwiki-retrieval/README.md)
+- Trying multiple dictionary forms moved all eight previously missed targets into the top ten. A first-pass review labeled 23 of the 46 added results off-topic. [#2 · Query expansion for ambiguous words](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/02-fiwiki-query-expansion/README.md)
+- I traced missing compound forms to a filter that skipped analyzer entries listing both the whole word and its parts. [#3 · Comparing two Finnish word analyzers](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/03-finnish-analyzers/README.md)
+- E5 similarity search put the intended article in the top ten for 19 of 20 inflected queries. The original dictionary-form keyword search did so for 12 of 20. [#4 · Finnish tokenization and retrieval](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/README.md)
+
+#### Estonian studies
+
+- Dictionary-form search put 11 of 12 intended articles in the top ten. The remaining query produced two possible dictionary forms, so the search kept the word as typed and missed its target. [#5 · Exact-word and dictionary-form search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/05-etwiki-retrieval/README.md)
+- Trying both readings for the query that #5 missed brought its intended article to first place. A first-pass review also found 10 off-topic results added across three new queries. [#6 · Query expansion for ambiguous words](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/06-etwiki-query-expansion/README.md)
+- The short and long forms in all five pairs produced the same dictionary search term and the same rank for the intended article. [#7 · Search with short and long word forms](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/07-etwiki-illatives/README.md)
+
+#### Finnish and Estonian comparison
+
+- For two Estonian words, both tokenizers returned two pieces and split the words at different positions. The write-up shows how to record those positions when reviewing a tokenizer change. [#8 · What token counts miss in Finnish and Estonian](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/08-fi-et-tokenization/README.md)
+
+See how the studies build on one another in the [series overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments).
 
 ### Future investigations
 
