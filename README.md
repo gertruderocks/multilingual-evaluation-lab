@@ -1,8 +1,6 @@
 # Multilingual Evaluation Lab
 
-I run small, reproducible experiments on multilingual search and language models. I’m focusing on studies I can carry out independently, with more work in Finnish followed by Estonian and other languages.
-
-The first studies started with a Finnish search problem. A search for *ruuassa* (“in the food”) can miss an article that uses *ruoka* (“food”).
+I design small, reproducible evaluations of multilingual search and language models. I focus on studies I can carry out independently and publish with enough detail for someone else to rerun. I’ve published four studies on Finnish search. Estonian is next, and I have open questions I’d like to revisit in Finnish.
 
 [Published mini-experiments](#published-mini-experiments) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
 
@@ -10,19 +8,22 @@ The first studies started with a Finnish search problem. A search for *ruuassa* 
 
 ### Published mini-experiments
 
-The three studies start with Finnish Wikipedia searches that miss the intended article. They trace the problem back to which dictionary forms the search uses and what it keeps from a word analyzer.
+A search for *ruuassa* (“in the food”) can miss an article that uses *ruoka* (“food”). I used problems like this to investigate what search matches, how it handles ambiguous words, and what changes when it ranks results by similarity between texts.
 
-| Experiment | What I found |
-| --- | --- |
-| [01 · Exact-word and dictionary-form search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/01-fiwiki-retrieval/README.md) | For 20 searches where the exact search word was absent from the intended article, dictionary-form matching brought 12 of the intended articles into the first ten results. |
-| [02 · Expanding ambiguous searches](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/02-fiwiki-query-expansion/README.md) | Keeping the typed word and trying possible dictionary forms put the intended article among the first ten results in each of the eight searches that had missed it. The first-pass review also found off-topic additions. |
-| [03 · Comparing two word analyzers](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/03-finnish-analyzers/README.md) | For 13 of 60 test words, the search rule kept the expected dictionary form only from PyOmorfi. PyVoikko had returned the same form alongside a breakdown of the compound, and the code skipped that reading. |
+- **#1 · Word matching.** I tested whether converting words to dictionary forms such as *ruoka* helped search find the target article. [Mini-experiment #1](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/01-fiwiki-retrieval/README.md)
+- **#2 · Ambiguous searches.** I kept the original search word and tried its possible dictionary forms, then checked which target pages came back and reviewed the added results for relevance. [Mini-experiment #2](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/02-fiwiki-query-expansion/README.md)
+- **#3 · Word analyzers.** I compared two tools that suggest dictionary forms and traced which suggestions my search code kept. [Mini-experiment #3](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/03-finnish-analyzers/README.md)
+- **#4 · How models split text and rank articles.** I looked at tokenization, the step that converts text into numbered units a model can process. I also compared keyword search with E5, a model that represents text so the search can rank matches by similarity. [Mini-experiment #4](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/README.md)
 
-I publish the test inputs, scoring code, saved results, and replay instructions so readers can rerun the comparisons and trace individual failures. [Mini-experiments repository](https://github.com/gertruderocks/multilingual-nlp-mini-experiments)
+The series overview brings together the results from all four studies. Each write-up includes an example and links to the test inputs, code, saved results, and replay instructions. [Finnish results and study overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-studies)
 
 ### Future investigations
 
-Possible Finnish follow-ups include testing whether better handling of compounds improves search, examining how tokenizers split words, and comparing keyword and embedding-based search. For Estonian, I’ll build the test cases from Estonian sources. Later experiments may explore cross-lingual retrieval, how well sources support AI answers, prompt regression testing, and evaluation for languages with fewer digital resources. [Series roadmap](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#next-studies)
+**Estonian is next.** I’ll build a new set of searches from Estonian sources and reuse the ranking measures from the Finnish comparison. [Estonian study plan](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-study)
+
+**More Finnish studies.** I’d like to test whether keeping whole compounds improves search, reduce the off-topic results from adding dictionary forms, and compare keyword and similarity search on Finnish help questions. [Finnish follow-up ideas](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-follow-up-ideas)
+
+Later, I may test search across languages, check whether retrieved sources support an AI answer, or measure how changes to a prompt affect model performance. I’m also interested in evaluating languages with fewer digital resources.
 
 ## Evaluation approach
 
@@ -38,12 +39,12 @@ I define the task and scoring rules before running an evaluation. I version the 
 
 ## Language coverage
 
-Finnish is the current study language. The [language notes](docs/languages/) cover Finnish, Estonian, North Sámi, Swedish, Norwegian, Dutch, and Russian. Future language comparisons depend on a specific question and suitable data.
+The published studies use Finnish. The [language notes](docs/languages/) include Estonian, North Sámi, Swedish, Norwegian, Dutch, and Russian as well as Finnish. I choose further comparisons based on the question and the available data.
 
 ## Documentation
 
 - [Evaluation](docs/evaluation.md) covers metrics, human judgments, and evaluation design.
-- [Retrieval](docs/retrieval.md), [morphology](docs/morphology.md), and [tokenization](docs/tokenization.md) cover how search systems match words and rank results.
+- The search and language notes cover how search ranks matches, how words change form, and how models turn text into tokens. [Retrieval](docs/retrieval.md) · [Morphology](docs/morphology.md) · [Tokenization](docs/tokenization.md)
 - [Language families](docs/language-families.md) and [language contact](docs/language-contact.md) cover possible comparisons across languages.
 
 ## Longer-term study

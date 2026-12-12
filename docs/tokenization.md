@@ -1,10 +1,8 @@
 # Tokenization
 
-Tokenization is one of the foundational components of modern AI systems.
+Tokenization converts text into a sequence of numbers a model can process. A tokenizer splits the text into pieces called **tokens** and looks up each piece’s numeric ID in its vocabulary. A token can represent a whole word, part of a word, or a character such as punctuation. [How tokenizers work](https://huggingface.co/docs/tokenizers/main/guides/pipeline)
 
-Before a language model can represent meaning through embeddings or perform reasoning, text must first be converted into tokens. The quality of tokenization directly influences model efficiency, vocabulary coverage, retrieval performance, translation quality, and downstream AI tasks.
-
-Within the Multilingual Evaluation Lab, tokenization is studied across language families, writing systems, morphological types, and resource settings to better understand how modern multilingual AI systems process human language.
+In mini-experiment #4, both E5 and FinBERT used one token for Finnish *Ruoka* (“food”) and two for *Ruuassa* (“in the food”). Both split *Ruuassa* into *Ruu* and *assa*. The Finnish ending is *-ssa*, so the second token groups it with the preceding *a*. The example shows how a model receives the word and where the split falls relative to the grammatical ending. [Worked Finnish example](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/README.md#one-article-two-searches)
 
 ---
 
@@ -24,17 +22,7 @@ This repository investigates questions such as:
 
 # What is tokenization?
 
-Tokenization converts raw text into smaller units that language models can process.
-
-These units may include:
-
-- characters
-- bytes
-- subwords
-- words
-- phrases
-
-Modern LLMs primarily rely on subword tokenization because it balances vocabulary size with the ability to represent previously unseen words.
+A tokenizer has a fixed vocabulary for a given model. Many models use **subword tokenization**. Their vocabularies include pieces of words, so the tokenizer can build up a word it has never seen as a single entry. The numeric IDs identify those pieces. The model uses those IDs to compute representations such as embeddings. [Tokenization algorithms and examples](https://huggingface.co/docs/transformers/tokenizer_summary)
 
 ---
 
@@ -54,24 +42,13 @@ Different tokenizers often produce substantially different segmentations for the
 
 # Why tokenization matters
 
-Tokenization influences many downstream AI capabilities, including:
-
-- embeddings
-- semantic search
-- Retrieval-Augmented Generation (RAG)
-- multilingual retrieval
-- translation
-- summarization
-- reasoning
-- inference cost
-
-Poor tokenization can increase sequence length, fragment meaningful morphemes, and reduce model efficiency.
+Each token takes one position in the model’s input. When a word takes more tokens, less text may fit in a passage with a fixed token limit. Token counts describe how the text is represented. To measure search quality, evaluate the results the full system returns.
 
 ---
 
 # Morphology and tokenization
 
-Morphological complexity is one of the most important factors influencing tokenization.
+Morphology describes how words are built and how their forms change. A tokenizer may split a word at a different place from its grammatical parts.
 
 Potential comparisons include:
 
