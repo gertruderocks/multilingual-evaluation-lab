@@ -126,6 +126,8 @@ Research questions:
 
 ## Retrieval
 
+One proposed cross-language study asks whether queries written in Russian can retrieve relevant Estonian or Finnish documents. [Study plans](../../README.md#future-investigations)
+
 Potential investigations include:
 
 - semantic search
@@ -135,7 +137,6 @@ Potential investigations include:
 
 Research questions:
 
-- Can Russian queries retrieve Finnish or Estonian documents?
 - How well do multilingual embedding models support Cyrillic retrieval?
 - Which retrieval models perform best across writing systems?
 

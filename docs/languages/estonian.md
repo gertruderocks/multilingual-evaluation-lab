@@ -6,7 +6,7 @@ Estonian is a Finnic language within the Uralic language family and one of the c
 
 Estonian combines rich morphology with strong digital infrastructure, established language-technology resources, and a history of sustained contact with German, Russian, Swedish, Finnish, and neighboring Baltic languages.
 
-Estonian is a candidate for a follow-up study and for comparisons with Finnish in tokenization, morphology, retrieval, and cross-lingual transfer.
+Published Estonian mini-experiments cover dictionary-form search, query expansion, and short and long word forms. A comparison with Finnish tests what token counts can miss about where a tokenizer splits a word. [Estonian studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies)
 
 ---
 
@@ -21,7 +21,7 @@ Estonian is especially valuable because it supports comparisons involving:
 - multilingual societies
 - differences between linguistic similarity and geographic proximity
 
-This makes Estonian an effective bridge between the repository’s Finnish-centered experiments and its broader work on Baltic and Northern European multilingual AI.
+The Finnish and Estonian studies provide examples for designing further comparisons in Baltic and Northern European multilingual AI.
 
 ---
 
@@ -279,9 +279,11 @@ Potential topics include:
 
 ## Future experiments
 
+Mini-experiment #9 will compare Estonian queries that use different wording to find the same page, including variants influenced by English or Russian. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
+
 Potential investigations include:
 
-- Compare Finnish and Estonian tokenization.
+- Compare Finnish and Estonian tokenization on queries in context and measure any differences in retrieval.
 - Compare embedding alignment across Finnic languages.
 - Measure Finnish–Estonian cross-lingual retrieval.
 - Compare Estonian retrieval across Finnish, Swedish, German, and Russian.

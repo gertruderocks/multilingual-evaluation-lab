@@ -6,7 +6,7 @@ Finnish is one of the world's most interesting languages for multilingual AI eng
 
 As a Uralic language with rich agglutinative morphology, extensive inflection, productive derivation, and frequent compound formation, Finnish presents challenges that differ substantially from those encountered in many Indo-European languages.
 
-Finnish is the primary study language in Multilingual Evaluation Lab. The [current research plan](../../README.md#current-focus) covers Finnish V1, a human-reviewed morphology study, and Mini Experiment #1, a Finnish Wikipedia self-retrieval study.
+Finnish is the language of the first four published mini-experiments on search, word analyzers, and tokenization. It also appears in the Finnish–Estonian tokenizer comparison. Finnish V1 is a separate, planned morphology study with human review. [Finnish studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies) · [Finnish V1](../../README.md#finnish-v1)
 
 ---
 

@@ -6,19 +6,19 @@ Rather than serving as general linguistic references, these documents focus on t
 
 Together, these profiles support comparative analysis across language families, language contact zones, writing systems, morphological types, and resource availability.
 
-Finnish is the current study language. The other profiles describe possible comparisons for future studies. The [current research plan](../../README.md#current-focus) lists the active work.
+Published mini-experiments cover Finnish and Estonian. The profiles describe the published work and questions for future studies. [Published studies and plans](../../README.md#current-focus)
 
 ## Language profiles
 
 | Language | Research role |
 | --- | --- |
-| [Finnish](finnish.md) | Primary study language for Finnish V1 and Finnish Wikipedia self-retrieval |
-| [Estonian](estonian.md) | Possible follow-up and a comparison for Finnic morphology and retrieval |
+| [Finnish](finnish.md) | Published search and tokenizer studies, plus a planned human-reviewed morphology study |
+| [Estonian](estonian.md) | Published search and tokenizer studies, plus a planned study of query wording |
 | [North Sámi](north-sami.md) | Possible comparison for Indigenous language technology and resource availability |
 | [Swedish](swedish.md) | Possible Nordic comparison for multilingual evaluation and language contact |
 | [Norwegian](norwegian.md) | Possible comparison for written varieties and Nordic multilingual NLP |
 | [Dutch](dutch.md) | Possible West Germanic comparison for compounds and multilingual NLP |
-| [Russian](russian.md) | Possible Slavic comparison for morphology, writing systems, and language contact |
+| [Russian](russian.md) | Proposed cross-language search with Russian queries, plus possible morphology and script comparisons |
 
 The [language families inventory](../language-families.md) covers the broader research scope. Each profile focuses on that language's role in possible studies.
 
