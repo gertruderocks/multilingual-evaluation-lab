@@ -4,7 +4,7 @@ Research notes and evaluation designs for multilingual NLP. The lab studies how 
 
 ## Current focus
 
-Career Lab develops two complementary tracks. **Finnish V1** is the flagship human-reviewed study. **Mini Experiment #1** is the first in a series of small, mechanically scored NLP experiments. This repository documents the research plans and evaluation methods. Study results will be linked after a documented run.
+This lab develops two complementary tracks. **Finnish V1** is the flagship human-reviewed study. **Mini Experiment #1** is the first in a series of small, mechanically scored NLP experiments. This repository documents the research plans and evaluation methods. Study results will be linked after a documented run.
 
 ### Finnish V1
 
