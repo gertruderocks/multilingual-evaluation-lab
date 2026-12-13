@@ -122,7 +122,7 @@ Research questions:
 
 ## Retrieval
 
-**Study 11, in review.** I compared two triggers for keyboard-layout repair on 40 Russian Calc help pages. The missing-token trigger recovered two tasks whose result lists were already nonempty. It also rewrote a deliberate code and returned an unrelated article. A follow-up would test offering a correction while keeping the reader’s original results available. [Russian studies](../../README.md#russian-studies)
+In study 11, I compared two triggers for keyboard-layout repair on 40 Russian Calc help pages. The missing-token trigger recovered two tasks whose result lists were already nonempty. It also rewrote a deliberate code and returned an unrelated article. A follow-up would test offering a correction while keeping the reader’s original results available. [11 · Russian keyboard-layout errors in help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/11-ru-calc-keyboard-repair/README.md)
 
 A separate cross-language study would ask whether Russian queries can retrieve relevant Estonian or Finnish documents. [Study plans](../../README.md#future-investigations)
 

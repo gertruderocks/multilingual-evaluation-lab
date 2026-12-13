@@ -31,11 +31,11 @@ Each write-up includes a worked example, test inputs, code, saved results, and r
 
 - Two Estonian forms had equal token counts and different suffix alignment across the two tokenizers. The check also flags overlapping character offsets that prevent a reliable alignment classification. [08 · What token counts miss in Finnish and Estonian](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/08-fi-et-tokenization/README.md)
 
+#### Russian studies
+
+- Checking for a missing token recovered two tasks whose original Russian Calc help searches already returned pages. The same keyboard-layout rule rewrote an intentional identifier and failed the preset criteria for a broader trial. [11 · Russian keyboard-layout errors in help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/11-ru-calc-keyboard-repair/README.md) · [Russian retrieval notes](docs/languages/russian.md#retrieval)
+
 See how the studies build on one another in the [series overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments).
-
-### Russian studies
-
-**11 · Russian keyboard-layout errors in help search** is in review. I tested two triggers for fixing Russian text typed on a US keyboard layout in Calc help search. Checking a missing token recovered two tasks whose original searches already returned pages. The same rule rewrote an intentional identifier and failed the preset criteria for a broader trial. [Russian retrieval notes](docs/languages/russian.md#retrieval)
 
 ### Future investigations
 
