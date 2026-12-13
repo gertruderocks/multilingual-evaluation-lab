@@ -6,7 +6,7 @@ Rather than serving as general linguistic references, these documents focus on t
 
 Together, these profiles support comparative analysis across language families, language contact zones, writing systems, morphological types, and resource availability.
 
-Published mini-experiments cover Finnish and Estonian. The profiles describe the published work and questions for future studies. [Published studies and plans](../../README.md#current-focus)
+The lab covers Finnish and Estonian search and tokenization, and its first Russian help-search study is in review. The profiles describe that work and questions for future studies. [Studies and plans](../../README.md#current-focus)
 
 ## Language profiles
 
@@ -14,11 +14,11 @@ Published mini-experiments cover Finnish and Estonian. The profiles describe the
 | --- | --- |
 | [Finnish](finnish.md) | Published search and tokenizer studies, plus a planned human-reviewed morphology study |
 | [Estonian](estonian.md) | Published studies of search, query wording, tokenization, and search alias release criteria |
+| [Russian](russian.md) | Keyboard-layout repair in help search, in review, and proposed cross-language search |
 | [North Sámi](north-sami.md) | Possible comparison for Indigenous language technology and resource availability |
 | [Swedish](swedish.md) | Possible Nordic comparison for multilingual evaluation and language contact |
 | [Norwegian](norwegian.md) | Possible comparison for written varieties and Nordic multilingual NLP |
 | [Dutch](dutch.md) | Possible West Germanic comparison for compounds and multilingual NLP |
-| [Russian](russian.md) | Proposed cross-language search with Russian queries, plus possible morphology and script comparisons |
 
 The [language families inventory](../language-families.md) covers the broader research scope. Each profile focuses on that language's role in possible studies.
 

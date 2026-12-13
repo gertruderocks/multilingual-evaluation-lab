@@ -1,8 +1,8 @@
 # Multilingual Evaluation Lab
 
-I design reproducible evaluations for multilingual search and AI. This repository holds the methods, rubrics, and study plans behind that work. The published studies cover Finnish and Estonian search and include a Finnish–Estonian tokenizer comparison. I use fixed test cases and saved results so a teammate can rerun a check and trace a result to the stage that produced it.
+I design reproducible evaluations for multilingual search and AI in Finnish, Estonian, and Russian. I test whether people can find actionable information when words change form, queries change wording, or text is typed on the wrong keyboard layout. This repository holds the methods, rubrics, and study plans. The mini-experiments include fixed test cases and saved results so a teammate can replay the check and see what changed.
 
-[Published mini-experiments](#published-mini-experiments) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
+[Published mini-experiments](#published-mini-experiments) · [Russian studies](#russian-studies) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
 
 ## Current focus
 
@@ -33,11 +33,15 @@ Each write-up includes a worked example, test inputs, code, saved results, and r
 
 See how the studies build on one another in the [series overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments).
 
+### Russian studies
+
+**11 · Russian keyboard-layout errors in help search** is in review. I tested two triggers for fixing Russian text typed on a US keyboard layout in Calc help search. Checking a missing token recovered two tasks whose original searches already returned pages. The same rule rewrote an intentional identifier and failed the preset criteria for a broader trial. [Russian retrieval notes](docs/languages/russian.md#retrieval)
+
 ### Future investigations
 
 **More Estonian search.** I’d like to test whether a narrower alias helps readers find training guides and preserves results for exact spelling and title lookups. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
 
-**Russian-language search.** I’d like to return to a July study idea and test whether Russian queries can retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
+**More Russian search.** I’d like to test offering a keyboard-layout correction while keeping the original results visible. A separate cross-language study would ask whether Russian queries retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
 
 **More Finnish studies.** I’d like to test whether keeping whole compounds improves search, reduce off-topic results from adding candidate lemmas, and have Finnish-speaking reviewers judge fresh help queries before choosing a default search method. [Finnish follow-up ideas](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-follow-up-ideas) · [Help search pilot criteria](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/fi-help-search/README.md#what-i-would-take-into-a-pilot)
 
@@ -57,7 +61,7 @@ I define the task and scoring rules before running an evaluation. I version the 
 
 ## Language coverage
 
-The language notes cover the published work in Finnish and Estonian and describe possible studies in Russian, North Sámi, Swedish, Norwegian, and Dutch. I choose comparisons based on the evaluation question and available data. [Language notes](docs/languages/)
+The language notes cover Finnish and Estonian search and tokenization, Russian help search, and possible studies in North Sámi, Swedish, Norwegian, and Dutch. I choose comparisons based on the evaluation question and available data. [Language notes](docs/languages/)
 
 ## Documentation
 

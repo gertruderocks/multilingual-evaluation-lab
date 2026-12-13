@@ -8,6 +8,8 @@ Estonian combines rich morphology with strong digital infrastructure, establishe
 
 Published Estonian mini-experiments cover lemma-based search, query expansion, short and long illative forms, changes in query wording, and a release check for a search alias. A comparison with Finnish tests what token counts can miss about where a tokenizer splits a word. [Estonian studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies)
 
+In study 10, an alias improved two training-guide searches and added an unrelated result to an exact spelling lookup. That release check informs the Russian study’s control for intentional identifiers. [Estonian alias release decision](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/10-estonian-search-alias/README.md#release-decision) · [Russian retrieval notes](russian.md#retrieval)
+
 ---
 
 ## Why Estonian is an important benchmark

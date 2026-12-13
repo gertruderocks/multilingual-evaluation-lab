@@ -2,11 +2,7 @@
 
 ## AI engineering profile
 
-Russian is one of the world's most important languages for multilingual AI engineering.
-
-As an East Slavic language with rich fusional morphology, the Cyrillic writing system, and extensive multilingual resources, Russian provides an outstanding benchmark for studying tokenization, embeddings, retrieval, multilingual reasoning, and cross-lingual transfer.
-
-Russian offers a possible Slavic comparison and a way to study connections among Slavic, Uralic, Turkic, and Caucasian language communities.
+Russian is an East Slavic language written in Cyrillic. In technical help search, Russian terms can appear alongside Latin-script commands, product names, or codes. Study 11 uses that mix to test when repairing one mistyped word helps a reader and when it changes an intentional identifier. [Russian studies](../../README.md#russian-studies)
 
 ---
 
@@ -126,7 +122,9 @@ Research questions:
 
 ## Retrieval
 
-One proposed cross-language study asks whether queries written in Russian can retrieve relevant Estonian or Finnish documents. [Study plans](../../README.md#future-investigations)
+**Study 11, in review.** I compared two triggers for keyboard-layout repair on 40 Russian Calc help pages. The missing-token trigger recovered two tasks whose result lists were already nonempty. It also rewrote a deliberate code and returned an unrelated article. A follow-up would test offering a correction while keeping the reader’s original results available. [Russian studies](../../README.md#russian-studies)
+
+A separate cross-language study would ask whether Russian queries can retrieve relevant Estonian or Finnish documents. [Study plans](../../README.md#future-investigations)
 
 Potential investigations include:
 
