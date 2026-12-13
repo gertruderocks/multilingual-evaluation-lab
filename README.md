@@ -22,6 +22,7 @@ Each write-up includes a worked example, test inputs, code, saved results, and i
 - Dictionary-form search put 11 of 12 intended articles in the top ten. The remaining query produced two possible dictionary forms, so the search kept the word as typed and missed its target. [#5 · Exact-word and dictionary-form search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/05-etwiki-retrieval/README.md)
 - Trying both readings for the query that #5 missed brought its intended article to first place. A first-pass review also found 10 off-topic results added across three new queries. [#6 · Query expansion for ambiguous words](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/06-etwiki-query-expansion/README.md)
 - The short and long forms in all five pairs produced the same dictionary search term and the same rank for the intended article. [#7 · Search with short and long word forms](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/07-etwiki-illatives/README.md)
+- Three of ten new alternative wordings returned zero results. In the pilot, the Booking.com page stayed first for all three wordings, even when the changed booking verb was absent from the index. [#9 · Wording changes in Estonian search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/09-etwiki-wording/README.md)
 
 #### Finnish and Estonian comparison
 
@@ -31,7 +32,7 @@ See how the studies build on one another in the [series overview](https://github
 
 ### Future investigations
 
-**More Estonian search.** For #9, I plan to compare Estonian queries that use different wording to find the same page, including variants influenced by English or Russian. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
+**More Estonian search.** For #10, I plan to test whether an alias for *vebinar* helps readers find training guides and check which other results the rule adds. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
 
 **Russian-language search.** I’d like to return to a July study idea and test whether Russian queries can retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
 
