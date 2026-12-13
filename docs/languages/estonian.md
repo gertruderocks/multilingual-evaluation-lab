@@ -6,7 +6,7 @@ Estonian is a Finnic language within the Uralic language family and one of the c
 
 Estonian combines rich morphology with strong digital infrastructure, established language-technology resources, and a history of sustained contact with German, Russian, Swedish, Finnish, and neighboring Baltic languages.
 
-Published Estonian mini-experiments cover dictionary-form search, query expansion, short and long word forms, changes in query wording, and a release check for a search alias. A comparison with Finnish tests what token counts can miss about where a tokenizer splits a word. [Estonian studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies)
+Published Estonian mini-experiments cover lemma-based search, query expansion, short and long illative forms, changes in query wording, and a release check for a search alias. A comparison with Finnish tests what token counts can miss about where a tokenizer splits a word. [Estonian studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies)
 
 ---
 
