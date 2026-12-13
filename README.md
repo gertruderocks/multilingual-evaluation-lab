@@ -2,7 +2,7 @@
 
 I design reproducible evaluations for multilingual search and AI in Finnish, Estonian, Russian, and Dutch. I test whether search finds usable guidance as wording or keyboard layout changes and whether a support decision follows the policy that applies. This repository holds the methods, rubrics, and study plans. The mini-experiments include fixed cases and saved results so a teammate can replay the checks.
 
-[Published mini-experiments](#published-mini-experiments) · [Dutch and Finnish travel support](#dutch-and-finnish-travel-support) · [Russian studies](#russian-studies) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
+[Published mini-experiments](#published-mini-experiments) · [Dutch and Finnish travel support](#dutch-and-finnish-travel-support) · [Dutch hotel search](#dutch-hotel-search) · [Russian studies](#russian-studies) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
 
 ## Current focus
 
@@ -41,6 +41,10 @@ Each write-up includes a worked example, test inputs, code, saved results, and r
 - On fictional car rentals, Dutch and Finnish could agree on the wrong branch’s policy. Filtering by booking details raised correctness in both languages from two to eight of eight complete reservations at the frozen ranking settings. The follow-up audit checks where that gain depends on trusted booking details. [13 · Same reservation, same answer](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/README.md)
 - When a reservation had separate rental and deposit rules, the evidence check stopped eight answers based on contradictory or incomplete localized text. Two wrong-charge answers still passed, so the policy failed its release criteria. [13.1 · Rental payment or deposit](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/clause-check/README.md)
 
+#### Dutch hotel search
+
+- Filtering only the first two candidates hid all verified matches on three of 20 supported requests. Filtering the first three restored an eligible first result on all 20 and retained 24 of 40 eligible results. [14 · Dutch hotel search with required and excluded amenities](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/14-nl-amenity-search/README.md)
+
 See how the studies build on one another in the [series overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments).
 
 ### Future investigations
@@ -67,7 +71,7 @@ I define the task and scoring rules before running an evaluation. I version the 
 
 ## Language coverage
 
-The language notes cover Finnish and Estonian search and tokenization, Russian help search, and Dutch–Finnish policy retrieval. They also document possible studies in North Sámi, Swedish, and Norwegian. [Language notes](docs/languages/)
+The language notes cover Finnish and Estonian search and tokenization, Russian help search, Dutch hotel search, and Dutch–Finnish policy retrieval. They also document possible studies in North Sámi, Swedish, and Norwegian. [Language notes](docs/languages/)
 
 ## Documentation
 

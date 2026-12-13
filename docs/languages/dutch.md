@@ -1,5 +1,9 @@
 # Dutch
 
+## Published hotel search study
+
+Study 14 tests whether hotel search honors Dutch requests for required or excluded amenities. The follow-up audit shows how a short candidate list can hide verified matches even when the filter applies the right rule. [14 · Dutch hotel search with required and excluded amenities](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/14-nl-amenity-search/README.md)
+
 ## Published studies with Finnish
 
 Study 13 tests whether a fictional rental reservation receives the applicable policy and decision in Dutch and Finnish. Study 13.1 gives the same booking separate rules for rental payment and the security deposit, then checks whether the selected clause and its wording support the decision. [13 · Same reservation, same answer](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/README.md) · [13.1 · Rental payment or deposit](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/clause-check/README.md)
