@@ -279,7 +279,7 @@ Potential topics include:
 
 ## Future experiments
 
-One follow-up to #10 is to compare a narrower alias with exact-word search and the original alias. Fresh queries would check training tasks alongside spelling and title lookups. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
+One follow-up to 10 is to compare a narrower alias with exact-word search and the original alias. Fresh queries would check training tasks alongside spelling and title lookups. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
 
 Potential investigations include:
 

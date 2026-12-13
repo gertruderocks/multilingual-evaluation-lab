@@ -2,7 +2,7 @@
 
 Tokenization converts text into a sequence of numbers a model can process. A tokenizer splits the text into pieces called **tokens** and looks up each piece’s numeric ID in its vocabulary. A token can represent a whole word, part of a word, or a character such as punctuation. [How tokenizers work](https://huggingface.co/docs/tokenizers/main/guides/pipeline)
 
-In mini-experiment #4, both E5 and FinBERT used one token for Finnish *Ruoka* (“food”) and two for *Ruuassa* (“in the food”). Both split *Ruuassa* into *Ruu* and *assa*. The Finnish ending is *-ssa*, so the second token groups it with the preceding *a*. The example shows how a model receives the word and where the split falls relative to the grammatical ending. [Worked Finnish example](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/README.md#one-article-two-searches)
+In mini-experiment 04, both E5 and FinBERT used one token for Finnish *Ruoka* (“food”) and two for *Ruuassa* (“in the food”). Both split *Ruuassa* into *Ruu* and *assa*. The Finnish ending is *-ssa*, so the second token groups it with the preceding *a*. The example shows how a model receives the word and where the split falls relative to the grammatical ending. [Worked Finnish example](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/README.md#one-article-two-searches)
 
 ---
 
