@@ -16,6 +16,7 @@ Each write-up includes a worked example, test inputs, code, saved results, and i
 - Trying multiple dictionary forms moved all eight previously missed targets into the top ten. A first-pass review labeled 23 of the 46 added results off-topic. [#2 · Query expansion for ambiguous words](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/02-fiwiki-query-expansion/README.md)
 - I traced missing compound forms to a filter that skipped analyzer entries listing both the whole word and its parts. [#3 · Comparing two Finnish word analyzers](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/03-finnish-analyzers/README.md)
 - E5 similarity search put the intended article in the top ten for 19 of 20 inflected queries. The original dictionary-form keyword search did so for 12 of 20. [#4 · Finnish tokenization and retrieval](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/README.md)
+- On Finnish Calc help, E5 put actionable instructions first on 10 of 17 tasks with a confirmed answer. Expanded BM25 did so on 7. The follow-up also measures what each method costs and checks what readers see when the collection lacks an answer. [#4 follow-up · Finnish help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/fi-help-search/README.md)
 
 #### Estonian studies
 
@@ -37,7 +38,7 @@ See how the studies build on one another in the [series overview](https://github
 
 **Russian-language search.** I’d like to return to a July study idea and test whether Russian queries can retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
 
-**More Finnish studies.** I’d like to test whether keeping whole compounds improves search, reduce the off-topic results from adding dictionary forms, and compare keyword and similarity search on Finnish help questions. [Finnish follow-up ideas](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-follow-up-ideas)
+**More Finnish studies.** I’d like to test whether keeping whole compounds improves search, reduce off-topic results from adding dictionary forms, and have Finnish-speaking reviewers judge fresh help queries before choosing a default search method. [Finnish follow-up ideas](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-follow-up-ideas) · [Help search pilot criteria](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/fi-help-search/README.md#what-i-would-take-into-a-pilot)
 
 I’m also interested in checking whether retrieved sources support an AI answer, measuring how changes to a prompt affect model performance, and evaluating languages with fewer digital resources.
 
