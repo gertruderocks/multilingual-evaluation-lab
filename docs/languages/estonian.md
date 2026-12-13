@@ -6,7 +6,7 @@ Estonian is a Finnic language within the Uralic language family and one of the c
 
 Estonian combines rich morphology with strong digital infrastructure, established language-technology resources, and a history of sustained contact with German, Russian, Swedish, Finnish, and neighboring Baltic languages.
 
-Published Estonian mini-experiments cover dictionary-form search, query expansion, short and long word forms, and the effect of changing one word in a query. A comparison with Finnish tests what token counts can miss about where a tokenizer splits a word. [Estonian studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies)
+Published Estonian mini-experiments cover dictionary-form search, query expansion, short and long word forms, changes in query wording, and a release check for a search alias. A comparison with Finnish tests what token counts can miss about where a tokenizer splits a word. [Estonian studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies)
 
 ---
 
@@ -279,7 +279,7 @@ Potential topics include:
 
 ## Future experiments
 
-Mini-experiment #10 will test a search alias motivated by the wording failures in #9. The test will track which intended guides the rule recovers and which additional pages appear. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
+One follow-up to #10 is to compare a narrower alias with exact-word search and the original alias. Fresh queries would check training tasks alongside spelling and title lookups. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
 
 Potential investigations include:
 

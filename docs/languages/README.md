@@ -13,7 +13,7 @@ Published mini-experiments cover Finnish and Estonian. The profiles describe the
 | Language | Research role |
 | --- | --- |
 | [Finnish](finnish.md) | Published search and tokenizer studies, plus a planned human-reviewed morphology study |
-| [Estonian](estonian.md) | Published search, query wording, and tokenizer studies, plus a planned search alias test |
+| [Estonian](estonian.md) | Published studies of search, query wording, tokenization, and search alias release criteria |
 | [North Sámi](north-sami.md) | Possible comparison for Indigenous language technology and resource availability |
 | [Swedish](swedish.md) | Possible Nordic comparison for multilingual evaluation and language contact |
 | [Norwegian](norwegian.md) | Possible comparison for written varieties and Nordic multilingual NLP |
