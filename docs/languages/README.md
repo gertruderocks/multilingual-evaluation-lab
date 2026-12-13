@@ -14,7 +14,7 @@ The lab’s published work covers Finnish and Estonian search and tokenization a
 | --- | --- |
 | [Finnish](finnish.md) | Published search and tokenizer studies, plus a planned human-reviewed morphology study |
 | [Estonian](estonian.md) | Published studies of search, query wording, tokenization, and search alias release criteria |
-| [Russian](russian.md) | Published keyboard-layout repair study and proposed cross-language search |
+| [Russian](russian.md) | Published studies of keyboard-layout repair and optional correction, plus proposed cross-language search |
 | [North Sámi](north-sami.md) | Possible comparison for Indigenous language technology and resource availability |
 | [Swedish](swedish.md) | Possible Nordic comparison for multilingual evaluation and language contact |
 | [Norwegian](norwegian.md) | Possible comparison for written varieties and Nordic multilingual NLP |

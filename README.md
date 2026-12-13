@@ -34,6 +34,7 @@ Each write-up includes a worked example, test inputs, code, saved results, and r
 #### Russian studies
 
 - Checking for a missing token recovered two tasks whose original Russian Calc help searches already returned pages. The same keyboard-layout rule rewrote an intentional identifier and failed the preset criteria for a broader trial. [11 · Russian keyboard-layout errors in help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/11-ru-calc-keyboard-repair/README.md) · [Russian retrieval notes](docs/languages/russian.md#retrieval)
+- An optional correction preserved the typed query and results until acceptance. A guard kept both guide recoveries and cut false offers from five to three across six literal lookups, still above the release threshold. [12 · Optional keyboard correction for Russian help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/12-ru-optional-keyboard-repair/README.md)
 
 See how the studies build on one another in the [series overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments).
 
@@ -41,7 +42,9 @@ See how the studies build on one another in the [series overview](https://github
 
 **More Estonian search.** I’d like to test whether a narrower alias helps readers find training guides and preserves results for exact spelling and title lookups. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
 
-**More Russian search.** I’d like to test offering a keyboard-layout correction while keeping the original results visible. A separate cross-language study would ask whether Russian queries retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
+**Dutch and Finnish travel support.** I’m prototyping an evaluation of whether the same fictional rental reservation receives the correct policy decision in Dutch and Finnish. The cases test language changes alongside changes to the pickup branch, rate, and payment stage.
+
+**More Russian search.** A cross-language study would ask whether Russian queries retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
 
 **More Finnish studies.** I’d like to test whether keeping whole compounds improves search, reduce off-topic results from adding candidate lemmas, and have Finnish-speaking reviewers judge fresh help queries before choosing a default search method. [Finnish follow-up ideas](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-follow-up-ideas) · [Help search pilot criteria](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/04-fiwiki-tokenization-dense/fi-help-search/README.md#what-i-would-take-into-a-pilot)
 

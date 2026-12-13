@@ -161,7 +161,7 @@ Common retrieval metrics include:
 
 Evaluation should consider both retrieval accuracy and system performance.
 
-For help search, I track whether a result gives enough instructions to complete the task. For query changes, I also record whether previously useful results move down, off-intent results appear, or exact input is rewritten. The Finnish Calc study uses task judgments to compare rankers. The Estonian alias and Russian keyboard-layout studies apply these checks to query changes. [Finnish and Estonian studies](../README.md#published-mini-experiments) · [Russian study](../README.md#russian-studies)
+For help search, I track whether a result gives enough instructions to complete the task. For query changes, I also record whether previously useful results move down, off-intent results appear, or exact input is rewritten. The Finnish Calc study uses task judgments to compare rankers. The Estonian alias and Russian keyboard-layout studies apply these checks to query changes. The Russian follow-up also checks when an optional correction is misleading and whether dismissal preserves the typed query and ranking. [Finnish and Estonian studies](../README.md#published-mini-experiments) · [Russian studies](../README.md#russian-studies)
 
 ---
 
