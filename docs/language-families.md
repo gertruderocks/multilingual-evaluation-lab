@@ -4,7 +4,7 @@ This document serves as the authoritative research inventory for languages inclu
 
 This inventory is broader than the project's active implementation scope. It identifies languages that may support future comparative work involving tokenization, embeddings, retrieval, evaluation, language contact, morphology, writing systems, and cross-lingual transfer.
 
-The active evaluation work covers Finnish, Estonian, and Russian. The language profiles also cover proposed comparisons. A language enters an experiment when it supports a defined evaluation question and suitable data are available. [Language profiles](languages/) · [Studies and plans](../README.md#current-focus)
+The active evaluation work covers Finnish, Estonian, Russian, and Dutch. The language profiles also cover proposed comparisons. A language enters an experiment when it supports a defined evaluation question and suitable data are available. [Language profiles](languages/) · [Studies and plans](../README.md#current-focus)
 
 ---
 

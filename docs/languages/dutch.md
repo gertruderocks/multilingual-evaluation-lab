@@ -1,5 +1,9 @@
 # Dutch
 
+## Published studies with Finnish
+
+Study 13 tests whether a fictional rental reservation receives the applicable policy and decision in Dutch and Finnish. Study 13.1 gives the same booking separate rules for rental payment and the security deposit, then checks whether the selected clause and its wording support the decision. [13 · Same reservation, same answer](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/README.md) · [13.1 · Rental payment or deposit](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/clause-check/README.md)
+
 ## Why Dutch matters for AI
 
 Dutch is a high-resource West Germanic language that provides an excellent benchmark for multilingual AI systems. It is closely related to English and German, making it useful for studying cross-lingual transfer, multilingual embeddings, retrieval, and machine translation.

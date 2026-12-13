@@ -1,8 +1,8 @@
 # Multilingual Evaluation Lab
 
-I design reproducible evaluations for multilingual search and AI in Finnish, Estonian, and Russian. I test whether people can find actionable information when words change form, queries change wording, or text is typed on the wrong keyboard layout. This repository holds the methods, rubrics, and study plans. The mini-experiments include fixed test cases and saved results so a teammate can replay the check and see what changed.
+I design reproducible evaluations for multilingual search and AI in Finnish, Estonian, Russian, and Dutch. I test whether search finds usable guidance as wording or keyboard layout changes and whether a support decision follows the policy that applies. This repository holds the methods, rubrics, and study plans. The mini-experiments include fixed cases and saved results so a teammate can replay the checks.
 
-[Published mini-experiments](#published-mini-experiments) · [Russian studies](#russian-studies) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
+[Published mini-experiments](#published-mini-experiments) · [Dutch and Finnish travel support](#dutch-and-finnish-travel-support) · [Russian studies](#russian-studies) · [Future experiments](#future-investigations) · [Evaluation methods](#evaluation-approach)
 
 ## Current focus
 
@@ -36,13 +36,16 @@ Each write-up includes a worked example, test inputs, code, saved results, and r
 - Checking for a missing token recovered two tasks whose original Russian Calc help searches already returned pages. The same keyboard-layout rule rewrote an intentional identifier and failed the preset criteria for a broader trial. [11 · Russian keyboard-layout errors in help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/11-ru-calc-keyboard-repair/README.md) · [Russian retrieval notes](docs/languages/russian.md#retrieval)
 - An optional correction preserved the typed query and results until acceptance. A guard kept both guide recoveries and cut false offers from five to three across six literal lookups, still above the release threshold. [12 · Optional keyboard correction for Russian help search](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/12-ru-optional-keyboard-repair/README.md)
 
+#### Dutch and Finnish travel support
+
+- On fictional car rentals, Dutch and Finnish could agree on the wrong branch’s policy. Filtering by booking details raised correctness in both languages from two to eight of eight complete reservations at the frozen ranking settings. The follow-up audit checks where that gain depends on trusted booking details. [13 · Same reservation, same answer](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/README.md)
+- When a reservation had separate rental and deposit rules, the evidence check stopped eight answers based on contradictory or incomplete localized text. Two wrong-charge answers still passed, so the policy failed its release criteria. [13.1 · Rental payment or deposit](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/clause-check/README.md)
+
 See how the studies build on one another in the [series overview](https://github.com/gertruderocks/multilingual-nlp-mini-experiments).
 
 ### Future investigations
 
 **More Estonian search.** I’d like to test whether a narrower alias helps readers find training guides and preserves results for exact spelling and title lookups. [Estonian follow-up](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#estonian-follow-up)
-
-**Dutch and Finnish travel support.** I’m prototyping an evaluation of whether the same fictional rental reservation receives the correct policy decision in Dutch and Finnish. The cases test language changes alongside changes to the pickup branch, rate, and payment stage.
 
 **More Russian search.** A cross-language study would ask whether Russian queries retrieve relevant Estonian or Finnish documents. [Russian retrieval notes](docs/languages/russian.md#retrieval)
 
@@ -64,7 +67,7 @@ I define the task and scoring rules before running an evaluation. I version the 
 
 ## Language coverage
 
-The language notes cover Finnish and Estonian search and tokenization, Russian help search, and possible studies in North Sámi, Swedish, Norwegian, and Dutch. I choose comparisons based on the evaluation question and available data. [Language notes](docs/languages/)
+The language notes cover Finnish and Estonian search and tokenization, Russian help search, and Dutch–Finnish policy retrieval. They also document possible studies in North Sámi, Swedish, and Norwegian. [Language notes](docs/languages/)
 
 ## Documentation
 

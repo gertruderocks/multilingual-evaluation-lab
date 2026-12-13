@@ -8,6 +8,8 @@ As a Uralic language with rich agglutinative morphology, extensive inflection, p
 
 Finnish is the language of the first four published mini-experiments on search, word analyzers, and tokenization. It also appears in the Finnish–Estonian tokenizer comparison. Finnish V1 is a separate, planned morphology study with human review. [Finnish studies](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#finnish-studies) · [Tokenizer comparison](https://github.com/gertruderocks/multilingual-nlp-mini-experiments#comparative-studies) · [Finnish V1](../../README.md#finnish-v1)
 
+In the Dutch–Finnish rental studies, I test whether the same booking receives the applicable policy and whether its wording supports the decision for the charge the traveller asked about. [13 · Same reservation, same answer](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/README.md) · [13.1 · Rental payment or deposit](https://github.com/gertruderocks/multilingual-nlp-mini-experiments/blob/main/experiments/13-nl-fi-rental-policy/clause-check/README.md)
+
 ---
 
 ## Why Finnish is an important benchmark

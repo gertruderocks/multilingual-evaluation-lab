@@ -163,6 +163,8 @@ Evaluation should consider both retrieval accuracy and system performance.
 
 For help search, I track whether a result gives enough instructions to complete the task. For query changes, I also record whether previously useful results move down, off-intent results appear, or exact input is rewritten. The Finnish Calc study uses task judgments to compare rankers. The Estonian alias and Russian keyboard-layout studies apply these checks to query changes. The Russian follow-up also checks when an optional correction is misleading and whether dismissal preserves the typed query and ranking. [Finnish and Estonian studies](../README.md#published-mini-experiments) · [Russian studies](../README.md#russian-studies)
 
+The Dutch–Finnish rental studies use separate checks for the booked scope, the charge the traveller asks about, and evidence in the selected language. I count a paired case as correct when both languages select the required evidence and return the appropriate action. [Dutch and Finnish travel support](../README.md#dutch-and-finnish-travel-support)
+
 ---
 
 # Example datasets

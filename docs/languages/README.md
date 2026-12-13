@@ -6,19 +6,19 @@ Rather than serving as general linguistic references, these documents focus on t
 
 Together, these profiles support comparative analysis across language families, language contact zones, writing systems, morphological types, and resource availability.
 
-The lab’s published work covers Finnish and Estonian search and tokenization and Russian help search. The profiles link to that work and to questions for future studies. [Studies and plans](../../README.md#current-focus)
+The lab’s published work includes Finnish and Estonian search and tokenization, Russian help search, and Dutch–Finnish rental-policy evaluation. The profiles link to published work and questions for future studies. [Studies and plans](../../README.md#current-focus)
 
 ## Language profiles
 
 | Language | Research role |
 | --- | --- |
-| [Finnish](finnish.md) | Published search and tokenizer studies, plus a planned human-reviewed morphology study |
+| [Finnish](finnish.md) | Published search and tokenizer studies and paired rental-policy evaluation with Dutch |
 | [Estonian](estonian.md) | Published studies of search, query wording, tokenization, and search alias release criteria |
 | [Russian](russian.md) | Published studies of keyboard-layout repair and optional correction, plus proposed cross-language search |
+| [Dutch](dutch.md) | Paired evaluation with Finnish of rental-policy selection and localized evidence |
 | [North Sámi](north-sami.md) | Possible comparison for Indigenous language technology and resource availability |
 | [Swedish](swedish.md) | Possible Nordic comparison for multilingual evaluation and language contact |
 | [Norwegian](norwegian.md) | Possible comparison for written varieties and Nordic multilingual NLP |
-| [Dutch](dutch.md) | Possible West Germanic comparison for compounds and multilingual NLP |
 
 The [language families inventory](../language-families.md) covers the broader research scope. Each profile focuses on that language's role in possible studies.
 
